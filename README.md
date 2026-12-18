@@ -42,7 +42,7 @@ The menu is keyboard-operable: arrow keys move between items, Home and End jump 
 
 ## Installation
 
-The commands below require `byron-theme` to be available from the npm registry. This source snapshot does not publish the package and does not claim that it is already listed or searchable in a public marketplace. If search does not show it after publication, enter the package name explicitly.
+The package is published to npm as `byron-theme@0.1.1` (the previous release was `0.1.0`). The commands below install it from the npm registry. If plugin search does not show it, enter the package name explicitly.
 
 ### Desktop app
 
@@ -55,6 +55,10 @@ dsh plugin --profile web add byron-theme
 ```
 
 No build or post-install script is needed or included.
+
+### Xiaogong series marker
+
+This package carries a machine-readable series marker: the top-level field `"xiaogong": { "series": "dsh" }` and the `"xiaogong-dsh"` keyword in `keywords`. They let the company-internal “Xiaogong Suite” plugin manager recognize plugins in our series; other series plugins should carry the same marker. Neither field affects installation or use by ordinary DSH users, and neither is a security signature, permission, or endorsement.
 
 ## Usage
 

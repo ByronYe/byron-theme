@@ -1,6 +1,6 @@
 {
   "name": "byron-theme",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "One Dark theme and appearance workbench for the DeepSeek Harness Web GUI, with layout, typography, zoom, and newline controls.",
   "type": "module",
   "license": "MIT",
@@ -21,8 +21,12 @@
     "one-dark",
     "appearance",
     "typography",
-    "plugin"
+    "plugin",
+    "xiaogong-dsh"
   ],
+  "xiaogong": {
+    "series": "dsh"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
