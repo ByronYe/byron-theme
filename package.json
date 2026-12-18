@@ -1,0 +1,62 @@
+{
+  "name": "byron-theme",
+  "version": "0.1.0",
+  "description": "One Dark theme and appearance workbench for the DeepSeek Harness Web GUI, with layout, typography, zoom, and newline controls.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Byron Ye",
+  "homepage": "https://github.com/ByronYe/byron-theme#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ByronYe/byron-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ByronYe/byron-theme/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "theme",
+    "one-dark",
+    "appearance",
+    "typography",
+    "plugin"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets",
+    "screenshots.json",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

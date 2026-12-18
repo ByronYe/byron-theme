@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <mask id="byron-theme-palette-hole" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+    <rect width="36" height="36" fill="#fff"/>
+    <circle cx="23.2" cy="22.9" r="2.7" fill="#000"/>
+  </mask>
+  <g mask="url(#byron-theme-palette-hole)">
+    <path d="M18 5.5C10.8 5.5 5 10.9 5 17.7c0 6.4 5.3 11.6 11.9 11.6 1.8 0 3.1-1.2 3.1-2.8 0-.7-.3-1.4-.8-2-.4-.5-.7-1.1-.7-1.8 0-1.4 1.2-2.5 2.8-2.5h2.6c3.5 0 6.1-2.4 6.1-5.6 0-4.2-5.1-9.1-12-9.1Z" fill="#282c34" stroke="#4b5263" stroke-width="1.2" stroke-linejoin="round"/>
+    <circle cx="12.5" cy="14.7" r="1.9" fill="#61afef"/>
+    <circle cx="16.7" cy="11" r="1.9" fill="#98c379"/>
+    <circle cx="21.5" cy="10.2" r="1.9" fill="#c678dd"/>
+    <circle cx="25.1" cy="13.1" r="1.9" fill="#e5c07b"/>
+    <circle cx="11" cy="20" r="1.9" fill="#e06c75"/>
+  </g>
+</svg>

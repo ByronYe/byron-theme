@@ -1,0 +1,1 @@
+![One Dark palette illustration: a stylized dark code window with colored syntax bars and a five-dot palette. Inspired by Atom One Dark Syntax (MIT, Copyright (c) 2016 GitHub Inc.) and One Dark UI (MIT, Copyright (c) 2014 GitHub Inc.); this independent project is not affiliated with or endorsed by Atom or GitHub.](preview.svg)
